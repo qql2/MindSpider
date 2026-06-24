@@ -1,0 +1,3 @@
+[submodule "DeepSentimentCrawling/MediaCrawler"]
+	path = DeepSentimentCrawling/MediaCrawler
+	url = https://github.com/NanmiCoder/MediaCrawler
