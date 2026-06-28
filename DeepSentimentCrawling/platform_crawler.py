@@ -280,8 +280,8 @@ postgres_db_config = {{
                 sys.executable, "main.py",
                 "--platform", platform,
                 "--lt", login_type,
-                "--type", "search",
-                "--save_data_option", save_data_option,
+                "--crawler-type", "search",
+                "--save-data-option", save_data_option,
                 "--headless", "false"
             ]
             
